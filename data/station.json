@@ -10,15 +10,15 @@
   "elevationFt": 4355,
   "dashboard": "https://ambientweather.net/dashboard/b937402f7843146297e761ffeb631e2a"
  },
- "updated": "2026-12-09T03:01-08:00",
+ "updated": "2026-12-09T19:58-08:00",
  "current": {
-  "tempf": 48.6,
-  "feelsLike": 46.62353773479028,
-  "humidity": 41,
-  "windspeedmph": 4.92,
-  "windgustmph": 5.82,
+  "tempf": 46.6,
+  "feelsLike": 46.6,
+  "humidity": 39,
+  "windspeedmph": 2.24,
+  "windgustmph": 2.24,
   "maxdailygust": 18.34,
-  "winddir": 2,
+  "winddir": 198,
   "uv": 0,
   "solarradiation": 0,
   "hourlyrainin": 0,
@@ -26,53 +26,53 @@
   "weeklyrainin": 0,
   "monthlyrainin": 0.748,
   "yearlyrainin": 4.681,
-  "baromrelin": 30.206,
-  "dateutc": 1796814060000,
+  "baromrelin": 30.186,
+  "dateutc": 1796875080000,
   "lastRain": 1796220300000,
-  "todayHi": 49.5,
-  "todayLo": 46.2,
-  "todaySun": 0.0,
-  "todaySunPeak": 0,
-  "todayUV": 0,
-  "todayUVAt": null
+  "todayHi": 62.8,
+  "todayLo": 44.8,
+  "todaySun": 1.98,
+  "todaySunPeak": 381.52,
+  "todayUV": 3,
+  "todayUVAt": "10:03"
  },
  "forecast": {
-  "fetched": "2026-12-09T03:01-08:00",
+  "fetched": "2026-12-09T19:58-08:00",
   "days": [
    {
-    "d": "2026-12-09",
-    "high": 55,
+    "d": "2026-12-10",
+    "high": 59,
     "low": 42,
     "precip": 0
    },
    {
-    "d": "2026-12-10",
-    "high": 58,
-    "low": 40,
-    "precip": 0
-   },
-   {
     "d": "2026-12-11",
-    "high": 56,
-    "low": 33,
-    "precip": 1
-   },
-   {
-    "d": "2026-12-12",
-    "high": 46,
-    "low": 28,
-    "precip": 0
-   },
-   {
-    "d": "2026-12-13",
-    "high": 45,
+    "high": 57,
     "low": 32,
     "precip": 0
    },
    {
+    "d": "2026-12-12",
+    "high": 43,
+    "low": 30,
+    "precip": 0
+   },
+   {
+    "d": "2026-12-13",
+    "high": 44,
+    "low": 33,
+    "precip": 0
+   },
+   {
     "d": "2026-12-14",
-    "high": 50,
-    "low": 35,
+    "high": 49,
+    "low": 36,
+    "precip": 0
+   },
+   {
+    "d": "2026-12-15",
+    "high": 52,
+    "low": 38,
     "precip": 0
    }
   ]
