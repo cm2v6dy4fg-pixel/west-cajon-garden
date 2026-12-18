@@ -10,34 +10,34 @@
   "elevationFt": 4355,
   "dashboard": "https://ambientweather.net/dashboard/b937402f7843146297e761ffeb631e2a"
  },
- "updated": "2026-12-17T20:39-08:00",
+ "updated": "2026-12-18T10:00-08:00",
  "current": {
-  "tempf": 46.8,
-  "feelsLike": 46.8,
-  "humidity": 18,
-  "windspeedmph": 1.12,
-  "windgustmph": 1.12,
-  "maxdailygust": 12.53,
-  "winddir": 44,
-  "uv": 0,
-  "solarradiation": 0,
+  "tempf": 59.5,
+  "feelsLike": 59.5,
+  "humidity": 22,
+  "windspeedmph": 6.71,
+  "windgustmph": 8.05,
+  "maxdailygust": 10.29,
+  "winddir": 354,
+  "uv": 2,
+  "solarradiation": 291.93,
   "hourlyrainin": 0,
   "dailyrainin": 0,
   "weeklyrainin": 0,
   "monthlyrainin": 0.748,
   "yearlyrainin": 4.681,
-  "baromrelin": 29.988,
-  "dateutc": 1797568680000,
+  "baromrelin": 30.047,
+  "dateutc": 1797616740000,
   "lastRain": 1796220300000,
-  "todayHi": 63.9,
-  "todayLo": 35.2,
-  "todaySun": 1.94,
-  "todaySunPeak": 379.11,
-  "todayUV": 3,
-  "todayUVAt": "10:10"
+  "todayHi": 60.6,
+  "todayLo": 43.7,
+  "todaySun": 0.34,
+  "todaySunPeak": 291.93,
+  "todayUV": 2,
+  "todayUVAt": "09:12"
  },
  "forecast": {
-  "fetched": "2026-12-17T20:39-08:00",
+  "fetched": "2026-12-18T10:00-08:00",
   "days": [
    {
     "d": "2026-12-18",
@@ -74,6 +74,12 @@
     "high": 38,
     "low": 26,
     "precip": 0
+   },
+   {
+    "d": "2026-12-24",
+    "high": 45,
+    "low": 31,
+    "precip": 0
    }
   ]
  },
@@ -89,7 +95,7 @@
    "d": "2026-07-31",
    "t": 98.8
   },
-  "recordStart": "2025-10-24"
+  "recordStart": "2025-10-25"
  },
  "months": [
   {
@@ -248,30 +254,20 @@
   },
   {
    "ym": "2026-12",
-   "days": 16,
-   "hi": 53.6,
-   "lo": 36.4,
+   "days": 17,
+   "hi": 54.2,
+   "lo": 36.3,
    "max": 64.9,
    "min": 28,
    "rain": 4.01,
    "frost": 2,
    "gust": 47.87,
-   "sun": 1.8,
+   "sun": 1.81,
    "uv": 3.2,
    "uvMax": 5
   }
  ],
  "recent": [
-  {
-   "d": "2026-12-03",
-   "hi": 51.8,
-   "lo": 37.2,
-   "rain": 0,
-   "gust": 15.88,
-   "sun": 1.12,
-   "uv": 5,
-   "uvAt": "11:51"
-  },
   {
    "d": "2026-12-04",
    "hi": 50.5,
@@ -401,6 +397,16 @@
    "sun": 1.94,
    "uv": 3,
    "uvAt": "10:19"
+  },
+  {
+   "d": "2026-12-17",
+   "hi": 63.9,
+   "lo": 35.2,
+   "rain": 0,
+   "gust": 12.53,
+   "sun": 1.94,
+   "uv": 3,
+   "uvAt": "10:10"
   }
  ]
 }
