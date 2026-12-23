@@ -10,76 +10,70 @@
   "elevationFt": 4355,
   "dashboard": "https://ambientweather.net/dashboard/b937402f7843146297e761ffeb631e2a"
  },
- "updated": "2026-12-22T11:50-08:00",
+ "updated": "2026-12-22T21:24-08:00",
  "current": {
-  "tempf": 36.9,
-  "feelsLike": 27.582807285768627,
-  "humidity": 53,
-  "windspeedmph": 15.88,
-  "windgustmph": 18.34,
-  "maxdailygust": 35.34,
-  "winddir": 266,
-  "uv": 3,
-  "solarradiation": 381.44,
+  "tempf": 35.1,
+  "feelsLike": 30.786237147212795,
+  "humidity": 43,
+  "windspeedmph": 4.92,
+  "windgustmph": 5.82,
+  "maxdailygust": 12.53,
+  "winddir": 305,
+  "uv": 0,
+  "solarradiation": 0,
   "hourlyrainin": 0,
   "dailyrainin": 0,
   "weeklyrainin": 0.02,
   "monthlyrainin": 0.768,
   "yearlyrainin": 4.701,
-  "baromrelin": 29.811,
-  "dateutc": 1797969000000,
+  "baromrelin": 29.902,
+  "dateutc": 1798003440000,
   "lastRain": 1797870120000,
-  "todayHi": 37.4,
+  "todayHi": 39,
   "todayLo": 30.4,
-  "todaySun": 1.02,
+  "todaySun": 1.97,
   "todaySunPeak": 383.37,
   "todayUV": 3,
   "todayUVAt": "10:09"
  },
  "forecast": {
-  "fetched": "2026-12-22T11:50-08:00",
+  "fetched": "2026-12-22T21:24-08:00",
   "days": [
    {
-    "d": "2026-12-22",
-    "high": 38,
-    "low": 24,
-    "precip": 0
-   },
-   {
     "d": "2026-12-23",
-    "high": 39,
+    "high": 41,
     "low": 29,
     "precip": 0
    },
    {
     "d": "2026-12-24",
-    "high": 47,
-    "low": 32,
-    "precip": 2
+    "high": 48,
+    "low": 31,
+    "precip": 1
    },
    {
     "d": "2026-12-25",
     "high": 51,
-    "low": 34,
-    "precip": 5
+    "low": 33,
+    "precip": 1
    },
    {
     "d": "2026-12-26",
-    "high": 52,
+    "high": 51,
     "low": 35,
-    "precip": 6
+    "precip": 4
    },
    {
     "d": "2026-12-27",
     "high": 51,
     "low": 34,
-    "precip": 5
+    "precip": 0
    },
    {
     "d": "2026-12-28",
     "high": 53,
-    "low": 34,
-    "precip": 48
+    "low": 35,
+    "precip": 54
    }
   ]
  },
