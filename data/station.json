@@ -10,77 +10,83 @@
   "elevationFt": 4355,
   "dashboard": "https://ambientweather.net/dashboard/b937402f7843146297e761ffeb631e2a"
  },
- "updated": "2026-12-24T21:13-08:00",
+ "updated": "2026-12-25T11:14-08:00",
  "current": {
-  "tempf": 34.3,
-  "feelsLike": 34.3,
-  "humidity": 41,
-  "windspeedmph": 2.91,
-  "windgustmph": 3.36,
-  "maxdailygust": 6.93,
-  "winddir": 246,
-  "uv": 0,
-  "solarradiation": 0,
+  "tempf": 48.9,
+  "feelsLike": 48.9,
+  "humidity": 33,
+  "windspeedmph": 1.34,
+  "windgustmph": 2.24,
+  "maxdailygust": 9.17,
+  "winddir": 52,
+  "uv": 3,
+  "solarradiation": 367.23,
   "hourlyrainin": 0,
   "dailyrainin": 0,
   "weeklyrainin": 0.02,
   "monthlyrainin": 0.768,
   "yearlyrainin": 4.701,
-  "baromrelin": 29.955,
-  "dateutc": 1798175520000,
+  "baromrelin": 29.935,
+  "dateutc": 1798225980000,
   "lastRain": 1797870120000,
-  "todayHi": 52.5,
-  "todayLo": 27,
-  "todaySun": 1.89,
-  "todaySunPeak": 401.38,
+  "todayHi": 49.5,
+  "todayLo": 28.9,
+  "todaySun": 0.75,
+  "todaySunPeak": 367.23,
   "todayUV": 3,
-  "todayUVAt": "10:11"
+  "todayUVAt": "10:12"
  },
  "forecast": {
-  "fetched": "2026-12-24T21:13-08:00",
+  "fetched": "2026-12-25T11:14-08:00",
   "days": [
    {
     "d": "2026-12-25",
-    "high": 52,
-    "low": 35,
+    "high": 53,
+    "low": 34,
     "precip": 0
    },
    {
     "d": "2026-12-26",
-    "high": 55,
+    "high": 54,
     "low": 37,
     "precip": 0
    },
    {
     "d": "2026-12-27",
-    "high": 53,
-    "low": 36,
+    "high": 52,
+    "low": 35,
     "precip": 0
    },
    {
     "d": "2026-12-28",
     "high": 54,
-    "low": 35,
-    "precip": 35
+    "low": 36,
+    "precip": 31
    },
    {
     "d": "2026-12-29",
-    "high": 48,
+    "high": 47,
     "low": 38,
-    "precip": 37
+    "precip": 53
    },
    {
     "d": "2026-12-30",
+    "high": 46,
+    "low": 41,
+    "precip": 76
+   },
+   {
+    "d": "2026-12-31",
     "high": 47,
-    "low": 40,
-    "precip": 71
+    "low": 38,
+    "precip": 76
    }
   ]
  },
  "frost": {
   "lastSpring": "2026-04-27",
   "firstFall": "2026-11-17",
-  "nights": 20,
+  "nights": 21,
   "coldest": {
    "d": "2026-12-23",
    "t": 25.5
@@ -89,7 +95,7 @@
    "d": "2026-07-31",
    "t": 98.8
   },
-  "recordStart": "2025-10-31"
+  "recordStart": "2025-11-01"
  },
  "months": [
   {
@@ -248,13 +254,13 @@
   },
   {
    "ym": "2026-12",
-   "days": 23,
-   "hi": 54.2,
-   "lo": 36.4,
+   "days": 24,
+   "hi": 54.1,
+   "lo": 36.0,
    "max": 70.9,
    "min": 25.5,
    "rain": 4.03,
-   "frost": 5,
+   "frost": 6,
    "gust": 47.87,
    "sun": 1.8,
    "uv": 3.1,
@@ -262,16 +268,6 @@
   }
  ],
  "recent": [
-  {
-   "d": "2026-12-10",
-   "hi": 64.9,
-   "lo": 41.7,
-   "rain": 0,
-   "gust": 10.29,
-   "sun": 1.94,
-   "uv": 3,
-   "uvAt": "10:02"
-  },
   {
    "d": "2026-12-11",
    "hi": 58.8,
@@ -401,6 +397,16 @@
    "sun": 1.94,
    "uv": 3,
    "uvAt": "10:09"
+  },
+  {
+   "d": "2026-12-24",
+   "hi": 52.5,
+   "lo": 27,
+   "rain": 0,
+   "gust": 9.17,
+   "sun": 1.9,
+   "uv": 3,
+   "uvAt": "10:11"
   }
  ]
 }
