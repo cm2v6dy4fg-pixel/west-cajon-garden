@@ -10,76 +10,76 @@
   "elevationFt": 4355,
   "dashboard": "https://ambientweather.net/dashboard/b937402f7843146297e761ffeb631e2a"
  },
- "updated": "2026-12-27T10:23-08:00",
+ "updated": "2026-12-27T14:48-08:00",
  "current": {
-  "tempf": 53.4,
-  "feelsLike": 53.4,
-  "humidity": 54,
-  "windspeedmph": 7.83,
-  "windgustmph": 9.17,
+  "tempf": 53.6,
+  "feelsLike": 53.6,
+  "humidity": 42,
+  "windspeedmph": 6.04,
+  "windgustmph": 6.93,
   "maxdailygust": 15.88,
-  "winddir": 334,
-  "uv": 3,
-  "solarradiation": 324.36,
+  "winddir": 63,
+  "uv": 1,
+  "solarradiation": 126.72,
   "hourlyrainin": 0,
   "dailyrainin": 0,
   "weeklyrainin": 0.02,
   "monthlyrainin": 0.768,
   "yearlyrainin": 4.701,
-  "baromrelin": 30.067,
-  "dateutc": 1798395720000,
+  "baromrelin": 30.026,
+  "dateutc": 1798411620000,
   "lastRain": 1797870120000,
-  "todayHi": 53.8,
+  "todayHi": 56.7,
   "todayLo": 37.2,
-  "todaySun": 0.43,
-  "todaySunPeak": 324.36,
+  "todaySun": 1.84,
+  "todaySunPeak": 383.37,
   "todayUV": 3,
   "todayUVAt": "10:12"
  },
  "forecast": {
-  "fetched": "2026-12-27T10:23-08:00",
+  "fetched": "2026-12-27T14:48-08:00",
   "days": [
    {
     "d": "2026-12-27",
-    "high": 53,
-    "low": 35,
+    "high": 51,
+    "low": 36,
     "precip": 0
    },
    {
     "d": "2026-12-28",
-    "high": 55,
-    "low": 35,
-    "precip": 79
+    "high": 54,
+    "low": 36,
+    "precip": 72
    },
    {
     "d": "2026-12-29",
-    "high": 46,
-    "low": 36,
-    "precip": 32
+    "high": 45,
+    "low": 37,
+    "precip": 52
    },
    {
     "d": "2026-12-30",
     "high": 45,
-    "low": 40,
-    "precip": 89
+    "low": 41,
+    "precip": 91
    },
    {
     "d": "2026-12-31",
-    "high": 46,
-    "low": 36,
-    "precip": 96
+    "high": 47,
+    "low": 39,
+    "precip": 94
    },
    {
     "d": "2027-01-01",
-    "high": 40,
+    "high": 42,
     "low": 30,
-    "precip": 96
+    "precip": 98
    },
    {
     "d": "2027-01-02",
-    "high": 40,
-    "low": 29,
-    "precip": 16
+    "high": 41,
+    "low": 30,
+    "precip": 25
    }
   ]
  },
