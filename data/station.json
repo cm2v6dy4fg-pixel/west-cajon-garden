@@ -10,75 +10,69 @@
   "elevationFt": 4355,
   "dashboard": "https://ambientweather.net/dashboard/b937402f7843146297e761ffeb631e2a"
  },
- "updated": "2026-12-30T12:06-08:00",
+ "updated": "2026-12-30T21:38-08:00",
  "current": {
-  "tempf": 43,
-  "feelsLike": 37.6123593795634,
+  "tempf": 45,
+  "feelsLike": 41.434845402692474,
   "humidity": 99,
-  "windspeedmph": 9.39,
-  "windgustmph": 14.76,
-  "maxdailygust": 35.34,
-  "winddir": 51,
-  "uv": 1,
-  "solarradiation": 112.12,
+  "windspeedmph": 6.49,
+  "windgustmph": 10.29,
+  "maxdailygust": 21.7,
+  "winddir": 335,
+  "uv": 0,
+  "solarradiation": 0,
   "hourlyrainin": 0,
   "dailyrainin": 0.02,
-  "weeklyrainin": 0.039,
-  "monthlyrainin": 0.807,
-  "yearlyrainin": 4.74,
-  "baromrelin": 29.76,
-  "dateutc": 1798661100000,
-  "lastRain": 1798646760000,
-  "todayHi": 43.2,
+  "weeklyrainin": 0.232,
+  "monthlyrainin": 1,
+  "yearlyrainin": 4.933,
+  "baromrelin": 29.737,
+  "dateutc": 1798695420000,
+  "lastRain": 1798695240000,
+  "todayHi": 45.1,
   "todayLo": 39.4,
-  "todaySun": 0.34,
+  "todaySun": 0.58,
   "todaySunPeak": 247.36,
   "todayUV": 2,
   "todayUVAt": "10:57"
  },
  "forecast": {
-  "fetched": "2026-12-30T12:06-08:00",
+  "fetched": "2026-12-30T21:38-08:00",
   "days": [
    {
-    "d": "2026-12-30",
-    "high": 45,
-    "low": 42,
-    "precip": 100
-   },
-   {
     "d": "2026-12-31",
-    "high": 47,
-    "low": 41,
+    "high": 46,
+    "low": 40,
     "precip": 100
    },
    {
     "d": "2027-01-01",
-    "high": 45,
-    "low": 34,
+    "high": 44,
+    "low": 33,
     "precip": 100
    },
    {
     "d": "2027-01-02",
-    "high": 42,
-    "low": 31,
-    "precip": 33
+    "high": 41,
+    "low": 30,
+    "precip": 39
    },
    {
     "d": "2027-01-03",
-    "high": 43,
+    "high": 44,
     "low": 35,
-    "precip": 37
+    "precip": 31
    },
    {
     "d": "2027-01-04",
     "high": 46,
     "low": 35,
-    "precip": 35
+    "precip": 27
    },
    {
     "d": "2027-01-05",
     "high": 48,
-    "low": 35,
+    "low": 36,
     "precip": 3
    }
   ]
